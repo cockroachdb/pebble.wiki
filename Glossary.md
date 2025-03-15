@@ -1,0 +1,1 @@
+* **Read amplification** - A measure of the number of disk reads that a user read (ie, a lookup of 1 key) needs to perform. We usually measure it as the number of sstables that need to be consulted. In a full Pebble LSM, this measurement is 6 (1 for each level L1-L6) + _n_ where _n_ is the number of sublevels in L0.
